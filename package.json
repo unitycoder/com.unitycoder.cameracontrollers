@@ -1,0 +1,22 @@
+{
+  "name": "com.unitycoder.cameracontrollers",
+  "displayName": "Camera & Character Controllers",
+  "version": "1.0.1",
+  "unity": "6000.0",
+  "description": "Reusable camera, character, arcade vehicle and flight controllers with presets, a setup wizard and generated sample scenes.",
+  "dependencies": {
+    "com.unity.inputsystem": "1.11.2"
+  },
+  "author": {
+    "name": "UnityCoder",
+    "url": "https://github.com/unitycoder"
+  },
+  "keywords": [
+    "camera",
+    "controller",
+    "character",
+    "vehicle",
+    "input",
+    "mobile"
+  ]
+}
