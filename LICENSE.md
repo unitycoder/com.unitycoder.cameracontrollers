@@ -149,18 +149,4 @@ later versions.
 
 ---
 
-## How to apply the VibeLicense to your project
 
-1. Copy this file into the root of your project as `LICENSE` or
-   `LICENSE.md`.
-2. Replace `<YEAR>`, `<NAME OF THE MEAT PROXY>` and the support link.
-3. Optionally, add this header to your source files:
-
-```
-// Copyright (c) <YEAR> <NAME OF THE MEAT PROXY>
-// Licensed under the VibeLicense 1.0. See LICENSE for details.
-// Vibe coded with AI. Free to use; for commercial use, please consider
-// supporting the meat proxy: <URL>
-```
-
-SPDX identifier (unofficial, until registered): `LicenseRef-VibeLicense-1.0`
