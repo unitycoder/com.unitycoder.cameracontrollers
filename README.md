@@ -1,5 +1,8 @@
 # Camera & Character Controllers
 
+<img width="683" height="949" alt="image" src="https://github.com/user-attachments/assets/93c4abb0-271b-49e6-ab28-b90c9239b48f" />
+
+
 A modular Unity 6 UPM package with 61 ready-to-configure presets, five reusable controller families (3D character, 2D character, arcade vehicle, arcade flight, and camera), shared keyboard/mouse/gamepad/touch input, and a setup wizard that creates a playable sample scene for every preset.
 
 ## Installation
